@@ -484,6 +484,7 @@ def cmd_selftest(_args) -> None:
     content, embeds = notify.build_collection_report("daily", int(_time.time()) - 86400)
     assert embeds and len(embeds) <= 10 and all(len(e.get("fields", [])) <= 25 for e in embeds)
     assert notify.esc("a*b_c") == "a\\*b\\_c"
+    assert notify._tg_html("_small_ a_b_c") == "<i>small</i> a_b_c"
     assert notify._ALLOWED.match("https://discord.com/api/webhooks/123/abc-DEF_1")
     assert not notify._ALLOWED.match("https://evil.example/api/webhooks/123/abc")
     # Channels: top/buy/sell use the signals channel when they have no webhook of their own

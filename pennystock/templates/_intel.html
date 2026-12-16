@@ -196,7 +196,7 @@
     {% if intel.cal %}
       <ul class="small">
       {% for e in intel.cal %}
-        <li><b>{{ e.date.day }}.{{ e.date.month }}.{{ e.date.year }}</b> <a class="term" href="/learn#{{ e.anchor }}">{{ e.label }}</a>
+        <li><b>{{ e.date.isoformat() }}</b> <a class="term" href="/learn#{{ e.anchor }}">{{ e.label }}</a>
           {% if e.late %}<span class="badge warn">late?</span>{% endif %} <span class="muted">estimate: {{ e.basis }}</span></li>
       {% endfor %}
       </ul>

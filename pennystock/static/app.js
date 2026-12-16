@@ -44,7 +44,7 @@
       rightPriceScale: { borderColor: c.grid },
       timeScale: { borderColor: c.grid },
       crosshair: { mode: 1 },
-      localization: { locale: "fi-FI" },
+      localization: { locale: "en-US" },
     });
   }
 
@@ -149,7 +149,7 @@
     frame.setAttribute("src", "https://s.tradingview.com/widgetembed/?symbol=" +
       encodeURIComponent(frame.getAttribute("data-symbol")) +
       "&interval=D&theme=" + (dark ? "dark" : "light") +
-      "&style=1&locale=fi&timezone=Europe%2FHelsinki&hide_side_toolbar=0&allow_symbol_change=0" +
+      "&style=1&locale=en&timezone=America%2FNew_York&hide_side_toolbar=0&allow_symbol_change=0" +
       "&saveimage=0&withdateranges=1" +
       (st.length ? "&studies=" + encodeURIComponent(st.join("\x1f")) : ""));
   }

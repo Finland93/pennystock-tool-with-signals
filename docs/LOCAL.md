@@ -36,7 +36,19 @@ python -m pennystock.cli create-user me
 uvicorn pennystock.main:app --host 127.0.0.1 --port 8000
 ```
 
-Open http://localhost:8000. The pages are empty until you add the keys of [INSTALL.md](INSTALL.md) step 4 to `data/local.env` and fetch data:
+Open http://localhost:8000. The pages are empty at first.
+
+**With invented demo data** (no keys needed): stop the site with Ctrl+C, use a separate folder, fill it and start again:
+
+```bash
+mkdir -p data/demo && export PENNYSTOCK_DATA_DIR=$PWD/data/demo && python tools/demo_data.py && python -m pennystock.cli create-user me
+```
+
+```bash
+uvicorn pennystock.main:app --host 127.0.0.1 --port 8000
+```
+
+**With real data:** go back with `export PENNYSTOCK_DATA_DIR=$PWD/data`. The pages stay empty until you add the keys of [INSTALL.md](INSTALL.md) step 4 to `data/local.env` and fetch data:
 
 ```bash
 python -m pennystock.cli backfill --days 60

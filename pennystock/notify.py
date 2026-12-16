@@ -134,6 +134,7 @@ def _tg_html(text) -> str:
     text = _LINK.sub(lambda m: f'<a href="{m.group(2).replace(chr(34), "%22")}">{m.group(1)}</a>', text)
     text = re.sub(r"\*\*([^\n]+?)\*\*", r"<b>\1</b>", text)
     text = re.sub(r"(?<![\w*])\*([^*\n<>]+?)\*(?![\w*])", r"<i>\1</i>", text)
+    text = re.sub(r"(?<![\w/])_([^_\n<>]+)_(?![\w/])", r"<i>\1</i>", text)
     text = re.sub(r"`([^`\n<>]+)`", r"<code>\1</code>", text)
     return re.sub(r"\x00(\d+)\x00", lambda m: stash[int(m.group(1))], text)
 

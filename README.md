@@ -4,6 +4,10 @@ A private, self-hosted dashboard that reads public data on US stocks **under $5*
 strict, published rule set (the **Tenbagger Screen**), and tells you about new signals in **Discord, Telegram or both**.
 It also teaches: every number on the site links to a lesson.
 
+**[See the presentation page](https://finland93.github.io/pennystock-tool-with-signals/)** or continue below.
+
+![Signal page with a price chart, the entry and the first sell level. Invented demo data.](site/img/company.webp)
+
 It runs on one small Linux server, costs nothing in data fees, and has no connection to a broker. It never trades.
 
 > **Not investment advice.** Penny stocks are among the riskiest investments there are, and many go to zero.
@@ -73,13 +77,15 @@ More in [SECURITY.md](SECURITY.md).
 | `pennystock/` | The application: FastAPI, Jinja2, SQLite |
 | `deploy/` | Installer, systemd units, settings template |
 | `docs/` | Guides, rules, research results, architecture |
+| `site/` | The presentation page (GitHub Pages) |
+| `tools/` | Demo data for screenshots and development |
 | `research/` | QuantConnect scripts of the 18 studies |
 
 Developers: start with [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
 
-Version 1.0.0. The rules were frozen on 2026-11-22 and have only a short live record so far. The original author has moved on
+Version 1.0.1. The rules were frozen on 2026-11-22 and have only a short live record so far. The original author has moved on
 to other work, so **you are welcome to continue the project**: open work is listed in [ROADMAP.md](ROADMAP.md).
 
 ## Licence
