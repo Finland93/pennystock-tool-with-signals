@@ -56,7 +56,7 @@ Check once more in a new window that you can still sign in. If not, undo in the 
 ## 3. Install the app
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/pennystock-tool-with-signals.git
+git clone https://github.com/Finland93/pennystock-tool-with-signals.git
 ```
 
 ```bash

@@ -3,7 +3,7 @@
 For development or a first look. Needs Linux or macOS (on Windows use WSL) and Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/pennystock-tool-with-signals.git && cd pennystock-tool-with-signals
+git clone https://github.com/Finland93/pennystock-tool-with-signals.git && cd pennystock-tool-with-signals
 ```
 
 ```bash

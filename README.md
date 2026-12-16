@@ -43,7 +43,7 @@ sudo apt-get update && sudo apt-get install -y git
 ```
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/pennystock-tool-with-signals.git
+git clone https://github.com/Finland93/pennystock-tool-with-signals.git
 ```
 
 ```bash
