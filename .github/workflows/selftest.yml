@@ -1,0 +1,25 @@
+name: selftest
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    env:
+      PENNYSTOCK_DATA_DIR: ${{ github.workspace }}/data
+      PENNYSTOCK_ENV_FILE: /dev/null
+      PENNYSTOCK_COOKIE_SECURE: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r requirements.txt
+      - run: python -m compileall -q pennystock research
+      - run: bash -n deploy/install.sh
+      - run: mkdir -p data && python -m pennystock.cli init && python -m pennystock.cli selftest
