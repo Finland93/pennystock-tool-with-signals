@@ -80,7 +80,7 @@ Developers: start with [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [CONTRIB
 ## Status
 
 Version 1.0.0. The rules were frozen on 2026-11-22 and have only a short live record so far. The original author has moved on
-to other work, so forks and further development are welcome.
+to other work, so **you are welcome to continue the project**: open work is listed in [ROADMAP.md](ROADMAP.md).
 
 ## Licence
 
